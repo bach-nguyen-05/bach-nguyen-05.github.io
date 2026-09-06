@@ -5,43 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Contact | Bach Nguyen</title>
   <link rel="stylesheet" href="styles/style.css" />
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-    /* Zoom in the entire page */
-    body {
-      zoom: 1.2; /* Adjust this value to increase or decrease the zoom level */
-    }
-  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 </head>
 <body>
 
-  <!-- NAVIGATION BAR -->
-  <div class="navbar">
-    <div class="brand">Bach Nguyen</div>
-    <div class="nav-links">
-      <a href="index.html">About me</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a href="index.html" class="masthead__title">Bach Nguyen</a>
+      <nav class="masthead__nav">
+        <a href="index.html">About</a>
+        <a href="publications.html">Publications</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="is-active">Contact</a>
+      </nav>
     </div>
-  </div>
+  </header>
 
-  <!-- MAIN CONTENT CONTAINER -->
-  <div class="container">
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>
-        Feel free to reach out if you’d like to collaborate or learn more about my work.
-        You can email me at <a href="mailto:dnguy154@asu.edu">Bach.Nguyen@asu.edu</a>.
-      </p>
-      <p>You can also find me on:</p>
-      <ul>
-        <li><a href="https://www.linkedin.com/in/bachnd05/" target="_blank">LinkedIn</a></li>
-        <li><a href="https://github.com/bach-nguyen-05" target="_blank">GitHub</a></li>
+  <!-- PAGE -->
+  <div class="page">
+
+    <!-- AUTHOR SIDEBAR -->
+    <aside class="sidebar">
+      <img class="sidebar__avatar" src="self.png" alt="Bach Nguyen" />
+      <h1 class="sidebar__name">Bach Nguyen</h1>
+      <p class="sidebar__tagline">Research Assistant · AI Reasoning Lab, Arizona State University</p>
+      <ul class="sidebar__links">
+        <li><span><i class="icon fa-solid fa-location-dot"></i>Tempe, AZ</span></li>
+        <li><a href="mailto:dnguy154@asu.edu"><i class="icon fa-solid fa-envelope"></i>Bach.Nguyen@asu.edu</a></li>
+        <li><a href="https://github.com/bach-nguyen-05" target="_blank" rel="noopener"><i class="icon fa-brands fa-github"></i>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/bachnd05/" target="_blank" rel="noopener"><i class="icon fa-brands fa-linkedin"></i>LinkedIn</a></li>
+        <li><a href="doc/resume.pdf" target="_blank" rel="noopener"><i class="icon fa-solid fa-file-pdf"></i>Curriculum Vitae</a></li>
       </ul>
-    </section>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+      <h1>Contact</h1>
+      <p class="lead">
+        I'm always happy to talk about research, projects, or collaboration.
+      </p>
+      <p>
+        The fastest way to reach me is by email at
+        <a href="mailto:dnguy154@asu.edu">Bach.Nguyen@asu.edu</a>. You can also
+        find me on the platforms below.
+      </p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/bachnd05/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>&nbsp; LinkedIn</a></li>
+        <li><a href="https://github.com/bach-nguyen-05" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>&nbsp; GitHub</a></li>
+      </ul>
+      <p>
+        <a class="btn" href="doc/resume.pdf" download target="_blank" rel="noopener"><i class="fa-solid fa-download"></i>Download my resume</a>
+      </p>
+    </main>
   </div>
 
   <!-- FOOTER -->
