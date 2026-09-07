@@ -1,20 +1,22 @@
 /* =========================================================
-   Bach Nguyen — academicpages-inspired theme
-   (adapted from the Minimal Mistakes / academicpages layout)
+   Bach Nguyen — academic portfolio
+   Layout & tone follow the academicpages / Minimal Mistakes
+   template: light, flat, text-forward. No heavy cards.
    ========================================================= */
 
 :root {
-  --accent: #2f7dbd;
-  --accent-dark: #21598a;
-  --text: #494e52;
-  --heading: #2f3134;
-  --muted: #7a8288;
+  --accent: #2b6ca3;
+  --accent-dark: #1d4d75;
+  --text: #3f4650;
+  --heading: #1f2328;
+  --muted: #6e7781;
   --bg: #ffffff;
-  --bg-alt: #fafbfc;
-  --border: #ecedee;
-  --masthead-h: 66px;
-  --content-max: 1200px;
-  --sidebar-w: 230px;
+  --bg-soft: #f7f8fa;
+  --border: #e6e8eb;
+  --masthead-h: 60px;
+  --page-max: 1040px;
+  --sidebar-w: 200px;
+  --gap: 56px;
 }
 
 * {
@@ -22,25 +24,28 @@
 }
 
 html {
-  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, sans-serif;
-  font-size: 17px;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.65;
   color: var(--text);
-  background-color: var(--bg);
+  background: var(--bg);
   -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
 }
 
 a {
   color: var(--accent);
   text-decoration: none;
-  transition: color 0.15s ease;
 }
 a:hover {
   color: var(--accent-dark);
@@ -51,6 +56,7 @@ h1, h2, h3 {
   color: var(--heading);
   line-height: 1.3;
   font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
 /* =========================  MASTHEAD  ========================= */
@@ -58,12 +64,12 @@ h1, h2, h3 {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: saturate(180%) blur(8px);
   border-bottom: 1px solid var(--border);
 }
 .masthead__inner {
-  max-width: var(--content-max);
+  max-width: var(--page-max);
   margin: 0 auto;
   min-height: var(--masthead-h);
   padding: 0 24px;
@@ -71,10 +77,10 @@ h1, h2, h3 {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 .masthead__title {
-  font-size: 1.35rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--heading);
   letter-spacing: -0.01em;
@@ -86,32 +92,33 @@ h1, h2, h3 {
 .masthead__nav {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   flex-wrap: wrap;
 }
 .masthead__nav a {
-  color: var(--text);
-  font-size: 0.95rem;
+  color: var(--muted);
+  font-size: 0.875rem;
   font-weight: 500;
-  padding: 8px 14px;
+  padding: 6px 12px;
   border-radius: 6px;
 }
 .masthead__nav a:hover {
-  color: var(--accent);
-  background: var(--bg-alt);
+  color: var(--heading);
+  background: var(--bg-soft);
   text-decoration: none;
 }
 .masthead__nav a.is-active {
   color: var(--accent);
+  font-weight: 600;
 }
 
 /* =========================  PAGE LAYOUT  ========================= */
 .page {
-  max-width: var(--content-max);
+  max-width: var(--page-max);
   margin: 0 auto;
-  padding: 44px 24px 24px;
+  padding: 48px 24px 8px;
   display: flex;
-  gap: 44px;
+  gap: var(--gap);
   align-items: flex-start;
 }
 
@@ -120,45 +127,48 @@ h1, h2, h3 {
   width: var(--sidebar-w);
   flex-shrink: 0;
   position: sticky;
-  top: calc(var(--masthead-h) + 28px);
-  text-align: center;
+  top: calc(var(--masthead-h) + 32px);
 }
 .sidebar__avatar {
-  width: 180px;
-  height: 180px;
-  max-width: 100%;
+  width: 130px;
+  height: 130px;
   object-fit: cover;
   border-radius: 50%;
-  margin: 0 auto 18px;
   display: block;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+  margin: 0 auto 16px;
+  box-shadow: 0 0 0 1px var(--border), 0 2px 10px rgba(0, 0, 0, 0.07);
 }
 .sidebar__name {
-  font-size: 1.35rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--heading);
+  line-height: 1.3;
   margin: 0 0 4px;
+  text-align: center;
 }
 .sidebar__tagline {
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 0.83rem;
   line-height: 1.5;
   margin: 0 0 18px;
+  text-align: center;
 }
 .sidebar__links {
   list-style: none;
   margin: 0;
-  padding: 0;
-  text-align: left;
-  display: inline-block;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--border);
 }
 .sidebar__links li {
-  margin: 9px 0;
-  font-size: 0.95rem;
+  margin: 0 0 11px;
+  font-size: 0.875rem;
+  line-height: 1.4;
 }
 .sidebar__links a,
 .sidebar__links span {
   color: var(--text);
-  display: inline-flex;
-  align-items: center;
+  display: flex;
+  align-items: baseline;
   gap: 10px;
 }
 .sidebar__links a:hover {
@@ -166,130 +176,139 @@ h1, h2, h3 {
   text-decoration: none;
 }
 .sidebar__links .icon {
-  width: 20px;
+  width: 15px;
+  flex-shrink: 0;
   text-align: center;
   color: var(--muted);
-  flex-shrink: 0;
+  font-size: 0.9em;
 }
 
 /* ----------  Main content  ---------- */
 .content {
   flex: 1;
   min-width: 0;
-  max-width: 780px;
+  max-width: 760px;
 }
 .content h1 {
-  font-size: 2rem;
-  margin: 0 0 8px;
+  font-size: 1.85rem;
+  margin: 0 0 10px;
 }
 .content h2 {
-  font-size: 1.4rem;
-  margin: 40px 0 14px;
-  padding-bottom: 8px;
+  font-size: 1.2rem;
+  margin: 38px 0 14px;
+  padding-bottom: 7px;
   border-bottom: 1px solid var(--border);
-}
-.content h2:first-of-type {
-  margin-top: 8px;
+  scroll-margin-top: calc(var(--masthead-h) + 16px);
 }
 .content h3 {
-  font-size: 1.12rem;
-  margin: 0 0 6px;
+  font-size: 1rem;
+  margin: 0 0 5px;
 }
 .content p {
-  margin: 0 0 16px;
+  margin: 0 0 15px;
 }
-.content ul {
-  padding-left: 22px;
-  margin: 0 0 16px;
+.content > ul {
+  padding-left: 20px;
+  margin: 0 0 15px;
 }
-.content li {
-  margin-bottom: 8px;
+.content > ul > li {
+  margin-bottom: 9px;
 }
 .lead {
-  font-size: 1.08rem;
+  font-size: 1.05rem;
   color: var(--muted);
-  margin-bottom: 24px;
+  margin-bottom: 22px !important;
 }
 
-/* ----------  Project cards  ---------- */
-.project-item {
-  padding: 18px 20px;
-  margin-bottom: 16px;
-  background: var(--bg-alt);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  transition: box-shadow 0.15s ease, transform 0.15s ease;
-}
-.project-item:hover {
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
-  transform: translateY(-2px);
-}
-.project-item h3 {
-  margin-bottom: 6px;
-}
-.project-item p {
-  margin: 0;
-  font-size: 0.97rem;
-  color: var(--text);
-}
-.tag {
-  display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--accent);
-  background: rgba(47, 125, 189, 0.1);
-  padding: 2px 10px;
-  border-radius: 999px;
-  margin-left: 8px;
-  vertical-align: middle;
-}
-
-/* ----------  Publications  ---------- */
+/* ----------  Publications (flat, template-style)  ---------- */
 .pub {
-  padding: 20px 22px;
-  margin-bottom: 18px;
-  background: var(--bg-alt);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  border-radius: 10px;
+  padding: 0 0 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.pub:last-of-type {
+  border-bottom: 0;
 }
 .pub__title {
-  font-size: 1.1rem;
-  margin: 0 0 8px;
-  line-height: 1.4;
+  font-size: 1.02rem;
+  font-weight: 650;
+  margin: 0 0 5px;
+  line-height: 1.45;
 }
 .pub__authors {
-  margin: 0 0 3px;
-  font-size: 0.95rem;
+  margin: 0 0 2px !important;
+  font-size: 0.9rem;
 }
 .pub__venue {
-  margin: 0 0 3px;
-  font-size: 0.95rem;
+  margin: 0 !important;
+  font-size: 0.9rem;
   font-style: italic;
   color: var(--muted);
 }
 .pub__note {
-  margin: 8px 0 0;
-  font-size: 0.9rem;
+  margin: 6px 0 0 !important;
+  font-size: 0.85rem;
   color: var(--muted);
 }
 .pub__links {
-  margin: 10px 0 0;
+  margin: 10px 0 0 !important;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
 }
 .pub__links a {
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  padding: 4px 12px;
+  color: var(--muted);
+  padding: 3px 10px;
   border: 1px solid var(--border);
-  border-radius: 6px;
-  background: #fff;
+  border-radius: 5px;
 }
 .pub__links a:hover {
+  color: var(--accent);
   border-color: var(--accent);
   text-decoration: none;
+}
+
+/* ----------  Projects (flat list)  ---------- */
+.project-item {
+  padding: 0 0 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.project-item:last-of-type {
+  border-bottom: 0;
+}
+.project-item h3 {
+  margin-bottom: 5px;
+  line-height: 1.45;
+}
+.project-item p {
+  margin: 0 !important;
+  font-size: 0.93rem;
+  color: var(--text);
+}
+
+/* ----------  Status tags  ---------- */
+.tag {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  padding: 1px 8px;
+  border-radius: 999px;
+  margin-left: 6px;
+  vertical-align: 2px;
+}
+.tag--published {
+  color: var(--accent);
+  background: rgba(43, 108, 163, 0.08);
+  border-color: rgba(43, 108, 163, 0.25);
 }
 
 /* ----------  Buttons  ---------- */
@@ -297,12 +316,12 @@ h1, h2, h3 {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 20px;
+  padding: 9px 18px;
   background: var(--accent);
   color: #fff;
-  border-radius: 8px;
+  border-radius: 7px;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 .btn:hover {
   background: var(--accent-dark);
@@ -315,53 +334,48 @@ h1, h2, h3 {
   display: flex;
   flex-wrap: wrap;
   gap: 32px;
-  margin-top: 20px;
+  margin-top: 18px;
 }
 .project-description {
-  flex: 1;
-  min-width: 300px;
+  flex: 1 1 320px;
+  min-width: 0;
 }
 .project-video {
-  flex: 1;
-  min-width: 300px;
-  max-width: 560px;
+  flex: 1 1 320px;
+  min-width: 0;
+  max-width: 520px;
 }
 .project-video iframe {
   width: 100%;
   aspect-ratio: 16 / 9;
   height: auto;
   border: 0;
-  border-radius: 10px;
+  border-radius: 8px;
 }
 
 /* =========================  FOOTER  ========================= */
 footer {
+  max-width: var(--page-max);
+  margin: 40px auto 0;
+  padding: 20px 24px 28px;
   text-align: center;
   color: var(--muted);
-  font-size: 0.9rem;
-  padding: 28px 24px;
-  margin-top: 24px;
+  font-size: 0.83rem;
   border-top: 1px solid var(--border);
 }
 
 /* =========================  RESPONSIVE  ========================= */
-@media (max-width: 860px) {
+@media (max-width: 800px) {
   .page {
     flex-direction: column;
     padding-top: 32px;
-    gap: 28px;
+    gap: 30px;
   }
   .sidebar {
     width: 100%;
     position: static;
-    top: auto;
-  }
-  .sidebar__avatar {
-    width: 150px;
-    height: 150px;
-  }
-  .sidebar__links {
-    display: inline-block;
+    max-width: 340px;
+    margin: 0 auto;
   }
   .content {
     max-width: 100%;
@@ -369,16 +383,108 @@ footer {
 }
 
 @media (max-width: 520px) {
-  body {
-    font-size: 16px;
-  }
   .masthead__inner {
     padding: 8px 16px;
   }
   .masthead__nav a {
-    padding: 6px 10px;
+    padding: 5px 9px;
+  }
+  .page {
+    padding-left: 18px;
+    padding-right: 18px;
   }
   .content h1 {
-    font-size: 1.6rem;
+    font-size: 1.55rem;
+  }
+}
+
+/* =========================  PRINT  =========================
+   A Letter page is ~756 CSS px, which would otherwise trip the
+   responsive breakpoint above and blow the layout up. Pin the
+   print layout explicitly so PDF exports look right. */
+@media print {
+  body {
+    font-size: 11pt;
+    line-height: 1.5;
+    color: #000;
+  }
+  .masthead {
+    position: static;
+    border-bottom: 1px solid #ccc;
+    background: none;
+    backdrop-filter: none;
+  }
+  .masthead__nav {
+    display: none;
+  }
+  .masthead__inner,
+  .page,
+  footer {
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .page {
+    display: block;
+    padding-top: 18px;
+  }
+  .sidebar {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-align: left;
+  }
+  .sidebar__avatar {
+    width: 84px;
+    height: 84px;
+    margin: 0;
+    flex-shrink: 0;
+    box-shadow: none;
+  }
+  .sidebar__name,
+  .sidebar__tagline {
+    text-align: left;
+    margin: 0;
+  }
+  .sidebar__name {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .sidebar__links {
+    border-top: 0;
+    padding: 6px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    font-size: 9pt;
+  }
+  .sidebar__links li {
+    margin: 0;
+  }
+  .content {
+    max-width: 100%;
+  }
+  .content h2 {
+    margin-top: 20px;
+  }
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+  .pub,
+  .project-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .btn {
+    background: none !important;
+    color: #000 !important;
+    border: 1px solid #000;
   }
 }

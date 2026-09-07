@@ -27,12 +27,12 @@
 
     <!-- AUTHOR SIDEBAR -->
     <aside class="sidebar">
-      <img class="sidebar__avatar" src="self.png" alt="Bach Nguyen" />
-      <h1 class="sidebar__name">Bach Nguyen</h1>
+      <img class="sidebar__avatar" src="avatar.png" alt="Bach Nguyen" />
+      <p class="sidebar__name">Bach Nguyen</p>
       <p class="sidebar__tagline">Research Assistant · AI Reasoning Lab, Arizona State University</p>
       <ul class="sidebar__links">
         <li><span><i class="icon fa-solid fa-location-dot"></i>Tempe, AZ</span></li>
-        <li><a href="mailto:dnguy154@asu.edu"><i class="icon fa-solid fa-envelope"></i>Bach.Nguyen@asu.edu</a></li>
+        <li><a href="mailto:bachnguyen@asu.edu"><i class="icon fa-solid fa-envelope"></i>bachnguyen@asu.edu</a></li>
         <li><a href="https://github.com/bach-nguyen-05" target="_blank" rel="noopener"><i class="icon fa-brands fa-github"></i>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/bachnd05/" target="_blank" rel="noopener"><i class="icon fa-brands fa-linkedin"></i>LinkedIn</a></li>
         <li><a href="doc/resume.pdf" target="_blank" rel="noopener"><i class="icon fa-solid fa-file-pdf"></i>Curriculum Vitae</a></li>
@@ -45,6 +45,21 @@
       <p class="lead">
         A selection of my work in language models, computer vision, and robotics.
       </p>
+
+      <div class="project-item">
+        <h3>
+          AIMING: Constrained Fine-Tuning of a Theorem-Proving LLM
+          <span class="tag">In progress</span>
+        </h3>
+        <p>
+          Wiring Lean 4 proof-compilation errors into hard constraints for a
+          Gurobi SQP optimizer, fine-tuning an 8B theorem-proving LLM
+          (Goedel-Prover-V2) by editing a tiny slice of its weights. Currently
+          building an LLM-as-judge pipeline to validate the reliability of
+          extracted proof-error spans before they are trusted as a training
+          signal. Private repository (ARC Lab).
+        </p>
+      </div>
 
       <div class="project-item">
         <h3>

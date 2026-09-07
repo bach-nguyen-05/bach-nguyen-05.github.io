@@ -1,0 +1,251 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Bach Nguyen} \\ \vspace{1pt}
+    \small 602-565-5951 $|$ \href{https://www.linkedin.com/in/bachnd05/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/bach-nguyen-05?tab=repositories}{\underline{GitHub}} $|$ \href{mailto:bachnd05@gmail.com}{\underline{bachnd05@gmail.com}} 
+    
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Arizona State University}{Tempe, AZ}
+      {Bachelor of Science in Computer Science}{08/2023 -- Expected 05/2027}
+    \resumeItemListStart
+        \resumeItem{GPA: 4.0/4.0, \ Specialty: NLP, Computer Vision and Reasoning in Multimodal Models
+}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Research Assistant in AI Reasoning Lab}{05/2025 -- Present}
+      {Arizona State University}{Tempe, AZ}
+      \resumeItemListStart
+        \resumeItem{Collaborated with Professor Ben Zhou in ARC Lab and PhD researchers on multimodal LLM reasoning and decision-making under uncertainty, contributing to novel frameworks for handling model hallucinations}
+        \resumeItem{Led a research on active reasoning benchmark for multimodal LLMs enabling iterative uncertainty resolution }
+        \resumeItem{Co-authored benchmark paper evaluating vision-language models' reasoning capabilities and performance on fundamental vision analogies including object detection, spatial reasoning, and visual understanding}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Mathematics Teaching Assistant}{08/2024 -- Present}
+      {Arizona State University}{Tempe, AZ}
+      \resumeItemListStart
+        \resumeItem{Assisted in teaching College Algebra, Discrete Math, and Calculus II in classes of around 80 students by providing mentoring, grading problem sets and assignments}
+        \resumeItem{Designed and facilitated adaptive group study sessions and instructional materials tailored to individual student learning needs, improving overall class performance and engagement}
+      \resumeItemListEnd
+
+
+
+      % \resumeSubheading
+      % {Student Verifier}{May 2024 -- July 2024}
+      % {Arizona State University}{Tempe, AZ}
+      % \resumeItemListStart
+      %   \resumeItem{Verified and validated student records to ensure accuracy and compliance with institutional policies}
+      %   \resumeItem{Collaborated with administrative staff to resolve discrepancies and maintain up-to-date student information}
+      %   \resumeItem{Provided support to students and faculty by answering inquiries and addressing concerns related to student records}
+      % \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+  \resumeSubHeadingListEnd
+
+
+
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+ \begin{itemize}[leftmargin=0.15 in, label={}]
+    \small{\item{
+    \textbf{``How Well Do LLMs Reason with Noisy Evidence? An Active Visual Reasoning Benchmark.''} \\ \textbf{ First Author} \quad \quad \textit{Under Review at NAACL 2027.
+    } } }
+
+    \small{\item{
+    \textbf{``VisAnalog: A Diagnostic Suite for Visual Concept Transfer on Natural Images.''} \\ \textbf{ Co-Author} (in collaboration with UC Davis) \quad \textit{Accepted at CVPR Workshop VisCon 2026.
+    } } }
+ \end{itemize}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+          {\textbf{Active Reasoning - Noisy Agentic Interaction} $|$ \emph{vLLM, PyTorch}}{06/2025 -- 3/2026}
+          \resumeItemListStart
+            \resumeItem{Architected active reasoning system where text-only LLMs orchestrate strategic multi-turn dialogues with VLMs to reduce hallucinations in visual question answering, implementing probabilistic belief updates that achieve 85\%+ confidence thresholds before final answer generation}
+            \resumeItem{Implemented adaptive questioning strategy with Bayesian belief state tracking that dynamically generates targeted follow-up queries based on response consistency and ensemble sampling (temperature=1.0), achieving 20\% accuracy improvement over traditional end-to-end VQA pipelines}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{DeepSeek-R1 Fine-Tune and Benchmark} $|$ \emph{Transformers, Unsloth}}{02/2025 -- 02/42025}
+          \resumeItemListStart
+            \resumeItem{Fine-tuned DeepSeek-R1-7B model on medical reasoning dataset using QLoRA (4-bit quantization + LoRA), achieving statistically significant accuracy improvement on BioASQ benchmark validated through 10-fold cross-validation}
+            \resumeItem{Optimized training pipeline on GPU-constrained environment through parameter-efficient fine-tuning techniques, reducing memory footprint by 35\% while maintaining model performance}
+            
+
+          \resumeItemListEnd
+          
+    
+
+    \resumeProjectHeading
+          {\textbf{OpenCV Object Detection and Image Processing} $|$ \emph{OpenCV, Numpy}}{03/2024 -- 06/2024}
+          \resumeItemListStart
+            \resumeItem{Developed real-time object detection system using OpenCV and Haar Cascade classifiers to accurately identify faces and vehicles with 90\%+ detection accuracy}
+            \resumeItem{Conducted extensive testing and optimization across various lighting conditions and environments, implementing optimized convolution kernels for edge detection to improve processing speed by 30\%}
+          \resumeItemListEnd
+
+    % \resumeProjectHeading
+    %       {\textbf{Autonomous Car Simulation} $|$ \emph{MATLAB}}{09/2023 -- 12/2023}
+    %       \resumeItemListStart
+    %         \resumeItem{Collaborated with three team members to develop pathfinding algorithm for autonomous vehicle navigation in randomized maze environments using sensor fusion from color, angle, and distance sensors}
+    %         \resumeItem{Applied SLAM principles for sensor fusion and error analysis, \href{https://www.youtube.com/watch?v=XTqInwcWXAY&t=203s}{\textcolor{NavyBlue}{implementing matrix-based map encoding with linear algebra} to represent 24 possible directional states, enabling efficient path planning and collision avoidance}}
+
+    %       \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C/C++, MATLAB, HTML, JavaScript, CSS, SQL} \\
+     \textbf{Frameworks and Libraries}{: PyTorch, vLLM, Transformers, Gradio, Unsloth, OpenCV, Flask, Pandas, Git/GitHub} \\
+     \textbf{Tools and Platforms}{: AWS, CUDA, Linux/Ubuntu, GPU Computing (A100/H200), Docker, tmux, GDB} \\
+     \textbf{Relevant Knowledge}{: RAG, RLHF, Computer Vision, Statistical Analysis, CNNs, RNNs, Transformers, BiLSTM}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

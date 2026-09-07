@@ -1,0 +1,215 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+% Widened from the original -0.5in/+1in/-0.5in/+1.0in to reclaim more of the
+% page for content while keeping a printable 0.4in margin on every side.
+\addtolength{\oddsidemargin}{-0.65in}
+\addtolength{\evensidemargin}{-0.65in}
+\addtolength{\textwidth}{1.3in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% itemsep/topsep lightly trimmed (enumitem, already loaded) -- keeps a real
+% gap between bullets for readability while still saving some vertical space
+% across ~15 bulleted lists on the page.
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=4pt, topsep=2pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=3pt, topsep=3pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Bach Nguyen} \\ \vspace{1pt}
+    \small 602-565-5951 $|$ \href{https://www.linkedin.com/in/bachnd05/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/bach-nguyen-05?tab=repositories}{\underline{GitHub}} $|$ \href{mailto:bachnd05@gmail.com}{\underline{bachnd05@gmail.com}} 
+    
+\end{center}
+\vspace{-15pt}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Arizona State University}{Tempe, AZ}
+      {Bachelor of Science in Computer Science}{08/2023 -- Expected 05/2027}
+    \resumeItemListStart
+        \resumeItem{GPA: 4.0/4.0, \ Dean's List \ $|$ \ Specialty: NLP, Computer Vision, and Reasoning in Multimodal Models}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \textbf{``How Well Do LLMs Reason with Noisy Evidence? An Active Visual Reasoning Benchmark.''} \\
+    \textbf{Bach Nguyen} (First Author) \quad \textit{Under review at NAACL 2027.}
+    }}
+    \vspace{-1pt}
+    \small{\item{
+    \textbf{``V\textsc{is}A\textsc{nalog}: A Diagnostic Suite for Visual Concept Transfer on Natural Images.''} \\
+    Z. Li, K. R. Chickering, B. Li, et al.\ (16 authors, incl.\ \textbf{Bach Nguyen}); Arizona State University, UC Davis, Luma AI \\
+    \textit{Accepted at CVPR Workshop VisCon 2026.} \ \href{https://arxiv.org/abs/2605.23141}{\underline{arXiv:2605.23141}}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Research Assistant, AI Reasoning Lab (Advisor: Prof.\ Ben Zhou, ARC Lab)}{05/2025 -- Present}
+      {Arizona State University}{Tempe, AZ}
+      \resumeItemListStart
+        \resumeItem{Designed \textbf{VisualNoiseQA}, a 1,000-instance benchmark as active reasoning task where text-only LLMs interrogate a noisy VLM sensor for VQA; benchmarking 8 LLM reasoners across 3 interaction strategies (ReAct, UoT, and a Belief-State Prompting I designed), showing huge performance gap of 10\%-60\% between strong and weak reasoners}
+        \resumeItem{Diagnosed failure modes separating strong from weak reasoners by replaying 2,000 belief-state trajectories and classifying 1,937 queries, isolating premature commitment (46\% vs.\ 13\%) and confirmatory bias (23\% vs.\ 13\%); tested whether LoRA self-distillation (1,800 trajectories) could learn this behavior, finding gains did not generalize and framing active reasoning as an open training problem}
+        \resumeItem{Co-authored \textbf{VisAnalog}, a 617-question visual-analogy suite, contributing evaluation and human validation that exposed a composition gap: frontier VLM accuracy falls from 77.4\% to 30.7\% as transformation depth grows from 1 to 4 steps, while human accuracy holds above 90\%}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Mathematics Teaching Assistant}{08/2024 -- Present}
+      {Arizona State University}{Tempe, AZ}
+      \resumeItemListStart
+        \resumeItem{Instructed and mentored roughly 80 students per semester across 3 courses (College Algebra, Discrete Mathematics, Calculus II), grading problem sets and exams and holding weekly office hours}
+        \resumeItem{Designed and led adaptive group study sessions and supplementary instructional materials targeting individual learning gaps, improving section engagement and exam preparedness}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+          {\textbf{AIMING: Constrained Training of a Theorem-Proving LLM} $|$ \emph{PyTorch, SQP, Lean 4}}{05/2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Wired Lean 4 proof-compilation errors into hard constraints for a Gurobi SQP optimizer, fine-tuning an 8B theorem-proving LLM (Goedel-Prover-V2) by editing only $n\approx64$ weights}
+            \resumeItem{Designing an LLM-as-judge validation pipeline that grades each proposed training-constraint span by attempting a compiler-verified repair at increasing scope, classifying span quality before it is trusted as a training signal}
+            \resumeItem{Validated that the approach generalizes: a threshold sweep found an operating point where suppression transfers to proofs never seen during training, limiting perplexity increase to 1.11x (vs.\ up to 9.2x at more aggressive settings) and avoiding fluency collapse}
+          \resumeItemListEnd
+
+    \resumeProjectHeading
+          {\textbf{DeepSeek-R1 Fine-Tune and Medical Reasoning Benchmark} $|$ \emph{LoRA, Unsloth, PyTorch}}{02/2025 -- 04/2025}
+          \resumeItemListStart
+            \resumeItem{Fine-tuned DeepSeek-R1-Distill-Llama-3-8B on $\sim$20,000 chain-of-thought medical QA examples (80\% of the \texttt{medical-o1-reasoning-SFT} dataset) using LoRA with 16 adapters across 7 transformer layers, supervising loss on both reasoning traces and final answers}
+            \resumeItem{Benchmarked the tuned model against the base checkpoint on 2,500--5,000 held-out examples using BioBERTScore, producing more accurate final answers with measurably shorter chains of thought}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, C/C++, MATLAB, SQL, JavaScript, HTML/CSS} \\
+     \textbf{Frameworks and Libraries}{: PyTorch, Transformers, vLLM, Unsloth, PEFT/LoRA, OpenCV, Flask, Gradio, Pandas} \\
+     \textbf{Tools and Platforms}{: AWS, CUDA, GPU Computing (A100/H200), Linux/Ubuntu, Docker, Git/GitHub, tmux, GDB} \\
+     \textbf{Methods}{: Active reasoning, uncertainty calibration (ECE), self-consistency, parameter-efficient fine-tuning, RAG, VQA benchmark design, CNNs, Transformers}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
