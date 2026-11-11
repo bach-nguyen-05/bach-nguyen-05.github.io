@@ -1,0 +1,31 @@
+title: About me
+
+# About Me
+
+I am **Bach Nguyen**, an undergraduate in Computer Science at *Arizona State University* and a research assistant in the ARC Lab, advised by **Prof. Ben Zhou**.
+
+I study how LLMs and agents reason under uncertainty, in particular how they decide which evidence to trust. I led [VisualNoiseQA](https://arxiv.org/abs/2610.07751), a benchmark of LLM reasoning over noisy visual evidence, co-authored VisAnalog, and co-lead AIMING, which trains a Lean 4 theorem prover from compiler errors. Next, I want to study how MLLMs behave or believe in our real world and uncertainty quantification.
+
+## Education
+
+- **Arizona State University**: B.S. in Computer Science, Grad: May 2027 (expected). 
+GPA 4.0/4.0
+
+## Experience
+
+- **Undergrad Research Assistant, ARC Lab** (Advisor: [Prof. Ben Zhou](https://xuanyu.me/)), Arizona State University, May 2025 to present.
+- **AI/ML Engineer Intern**, Expeditise LLC, Aug 2026 to present. 
+- **Mathematics Teaching Assistant**, Arizona State University, Aug 2024 to present.
+
+## Publications
+
+{{include _publications.html}}
+
+[All publications →](publications.html)
+
+## Selected Projects
+
+- **AIMING**: constrained training of a Lean 4 theorem-proving LLM (co-lead, in progress)
+- [DeepSeek-R1 fine-tune and medical reasoning benchmark](https://github.com/bach-nguyen-05/Fine-tuned-DeepSeek-R1)
+
+[All projects →](projects.html)
