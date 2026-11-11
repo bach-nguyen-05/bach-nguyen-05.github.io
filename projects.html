@@ -29,10 +29,11 @@
     <aside class="sidebar">
       <img class="sidebar__avatar" src="avatar.png" alt="Bach Nguyen" />
       <p class="sidebar__name">Bach Nguyen</p>
-      <p class="sidebar__tagline">Research Assistant · AI Reasoning Lab, Arizona State University</p>
+      <p class="sidebar__tagline">Undergraduate Researcher · ARC Lab, Arizona State University</p>
       <ul class="sidebar__links">
         <li><span><i class="icon fa-solid fa-location-dot"></i>Tempe, AZ</span></li>
         <li><a href="mailto:bachnguyen@asu.edu"><i class="icon fa-solid fa-envelope"></i>bachnguyen@asu.edu</a></li>
+        <li><a href="https://scholar.google.com/citations?user=63PZRaIAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="icon fa-solid fa-graduation-cap"></i>Google Scholar</a></li>
         <li><a href="https://github.com/bach-nguyen-05" target="_blank" rel="noopener"><i class="icon fa-brands fa-github"></i>GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/bachnd05/" target="_blank" rel="noopener"><i class="icon fa-brands fa-linkedin"></i>LinkedIn</a></li>
         <li><a href="doc/resume.pdf" target="_blank" rel="noopener"><i class="icon fa-solid fa-file-pdf"></i>Curriculum Vitae</a></li>
@@ -43,37 +44,58 @@
     <main class="content">
       <h1>Projects</h1>
       <p class="lead">
-        A selection of my work in language models, computer vision, and robotics.
+        Research projects first, followed by personal and course projects.
       </p>
 
+      <h2>Research</h2>
+
       <div class="project-item">
         <h3>
-          AIMING: Constrained Fine-Tuning of a Theorem-Proving LLM
-          <span class="tag">In progress</span>
+          <a href="https://arxiv.org/abs/2610.07751" target="_blank" rel="noopener">VisualNoiseQA: Active Visual Reasoning under Noisy Evidence</a>
+          <span class="tag">First author</span>
         </h3>
         <p>
-          Wiring Lean 4 proof-compilation errors into hard constraints for a
-          Gurobi SQP optimizer, fine-tuning an 8B theorem-proving LLM
-          (Goedel-Prover-V2) by editing a tiny slice of its weights. Currently
-          building an LLM-as-judge pipeline to validate the reliability of
-          extracted proof-error spans before they are trusted as a training
-          signal. Private repository (ARC Lab).
+          A 1,000-instance benchmark where a text-only LLM answers visual questions
+          by querying a noisy vision-language model whose self-consistency serves as
+          the uncertainty signal. Across 8 LLM reasoners and 3 strategies (ReAct,
+          UoT, and Belief-State Prompting), the best reaches 67.7%, compared with
+          69–92% for humans and 20–36% for the vision model alone. Analysis of 2,000
+          belief-state trajectories shows weaker reasoners commit early and ask
+          confirming rather than disconfirming questions.
         </p>
       </div>
 
       <div class="project-item">
         <h3>
-          Active Reasoning — Noisy Agentic Interaction
-          <span class="tag">Research</span>
+          AIMING: Constrained Fine-Tuning of a Theorem-Proving LLM (Lean 4)
+          <span class="tag">Co-lead · In progress</span>
         </h3>
         <p>
-          An active reasoning system in which text-only LLMs orchestrate
-          strategic multi-turn dialogues with vision-language models to reduce
-          hallucinations in visual question answering, using probabilistic belief
-          updates and an adaptive questioning strategy with Bayesian belief-state
-          tracking. Built with vLLM and PyTorch.
+          Turning Lean 4 compiler errors into token-level constraints for the lab's
+          SQP optimizer, fine-tuning an 8B prover (Goedel-Prover-V2) through about 64
+          gradient-selected weights. Built generation-time evaluation (pass@k,
+          <code>sorry</code> and termination checks) and am now grading span
+          reliability with a compiler-verified repair ladder, to build training
+          signals that stay reliable when their source is not. Private repository
+          (ARC Lab).
         </p>
       </div>
+
+      <div class="project-item">
+        <h3>
+          <a href="https://arxiv.org/abs/2605.23141" target="_blank" rel="noopener">VisAnalog: Visual Concept Transfer on Natural Images</a>
+          <span class="tag">Co-author</span>
+        </h3>
+        <p>
+          Annotated, validated, and evaluated a 617-question visual-analogy suite.
+          GPT-o3 accuracy falls from 77.4% to 30.7% as transformation depth grows
+          from 1 to 4 steps while humans stay at 90–100%, and giving the model the
+          ground-truth transformation shows that inferring the visual relation, not
+          applying it, is the main bottleneck.
+        </p>
+      </div>
+
+      <h2>Personal Projects</h2>
 
       <div class="project-item">
         <h3>
@@ -100,14 +122,15 @@
 
       <div class="project-item">
         <h3>
-          <a href="https://github.com/bach-nguyen-05/Fine-tuned-DeepSeek-R1" target="_blank" rel="noopener">DeepSeek-R1 fine-tune on a reasoning dataset and benchmark</a>
+          <a href="https://github.com/bach-nguyen-05/Fine-tuned-DeepSeek-R1" target="_blank" rel="noopener">DeepSeek-R1 fine-tune and medical reasoning benchmark</a>
           <span class="tag">NLP</span>
         </h3>
         <p>
-          A detailed report on fine-tuning the DeepSeek-R1 model on a reasoning
-          dataset, including performance benchmarks and insights into model
-          improvements. The fine-tuning and benchmarking methods, along with
-          project slides, are posted on GitHub.
+          Fine-tuned DeepSeek-R1-Distill-Llama-8B with LoRA on 20,000
+          chain-of-thought instances from medical-o1-reasoning-SFT, then
+          benchmarked it against the base checkpoint with BioBERTScore: better
+          final answers with shorter chains of thought. Code and slides are on
+          GitHub.
         </p>
       </div>
 
@@ -147,23 +170,12 @@
         </p>
       </div>
 
-      <div class="project-item">
-        <h3>
-          Multimodal LLMs
-          <span class="tag">In progress</span>
-        </h3>
-        <p>
-          A work-in-progress project exploring the integration of multimodal
-          features into large language models, aiming to enhance interaction with
-          both text and visual data.
-        </p>
-      </div>
     </main>
   </div>
 
   <!-- FOOTER -->
   <footer>
-    &copy; 2025 Bach Nguyen. All rights reserved.
+    &copy; 2026 Bach Nguyen. All rights reserved.
   </footer>
 
 </body>
