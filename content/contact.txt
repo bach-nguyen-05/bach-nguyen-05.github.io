@@ -9,4 +9,4 @@ Reach out to me at [bachnguyen@asu.edu](mailto:dnguy154@asu.edu). You can also f
 - [LinkedIn](https://www.linkedin.com/in/bachnd05/)
 - [GitHub](https://github.com/bach-nguyen-05)
 
-button: Download my CV | doc/resume.pdf
+button: Download my CV | doc/Bach%20Nguyen%20CV.pdf

@@ -13,6 +13,7 @@ GPA 4.0/4.0
 
 ## Experience
 
+- **Research Intern**, Penn State University, Nov 2026 to present. Working on conformal prediction and world models.
 - **Undergrad Research Assistant, ARC Lab** (Advisor: [Prof. Ben Zhou](https://xuanyu.me/)), Arizona State University, May 2025 to present.
 - **AI/ML Engineer Intern**, Expeditise LLC, Aug 2026 to present. 
 - **Mathematics Teaching Assistant**, Arizona State University, Aug 2024 to present.
